@@ -79,6 +79,17 @@ button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; bor
   animation: rise 1.2s 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
+/* The contact line and the link to the sign-in texts page on the home page. */
+.contact {
+  margin-top: 1rem;
+  padding: 0.45rem 0.95rem;
+  border: 1px solid rgba(255, 247, 241, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 247, 241, 0.08);
+  font-size: 0.95rem;
+}
+.contact a { color: var(--cream); }
+
 @keyframes rise {
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: none; }
