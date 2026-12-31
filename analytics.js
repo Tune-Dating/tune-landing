@@ -20,7 +20,9 @@ gtag("consent", "default", {
     "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL",
     "PL", "PT", "RO", "SK", "SI", "ES", "SE",
     "IS", "LI", "NO",
-    "GB", "CH"
+    "GB", "CH",
+    // Parts of the European Union that have their own country code.
+    "AX", "GF", "GP", "MQ", "MF", "YT", "RE"
   ]
 });
 
