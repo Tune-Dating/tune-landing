@@ -28,12 +28,9 @@ gtag("consent", "default", {
 
 gtag("js", new Date());
 
-(function () {
-  var config = {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  };
-  // A page without the tag can be the previous page, so the address of a previous page of this site is not sent.
-  if (document.referrer.indexOf(location.origin + "/") === 0) config.page_referrer = location.origin + "/";
-  gtag("config", "G-ZKVFRZ5TDE", config);
-})();
+// The tag always sends document.referrer: it ignores "page_referrer" here. So each page without the tag has a referrer
+// policy that hides its address from the next page.
+gtag("config", "G-ZKVFRZ5TDE", {
+  allow_google_signals: false,
+  allow_ad_personalization_signals: false
+});
